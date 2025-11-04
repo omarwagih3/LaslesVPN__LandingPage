@@ -1,0 +1,84 @@
+.nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  min-height: 4.5rem;
+}
+
+.nav__logo {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.nav__logo-text {
+  color: var(--color-text-dark-blue);
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.nav__logo-text-vpn {
+  font-weight: 700;
+}
+
+.nav__links {
+  display: flex;
+  gap: 4rem;
+  color: var(--color-text-grey);
+
+  & a:hover {
+    color: var(--color-orange);
+    border-bottom: 0.1rem solid var(--color-orange);
+    transition: all var(--timing-animation);
+  }
+}
+
+// .nav__link {
+//   //   display: flex;
+//   //   flex-wrap: wrap;
+//   //   font-weight: 400;
+// }
+
+.nav__buttons {
+  display: flex;
+  gap: 1.6rem;
+  font-weight: 500;
+}
+
+.nav__button {
+  color: var(--color-text-dark-blue);
+}
+
+.nav__button--login {
+  padding: 0.8rem 1.6rem;
+  //   min-width: 15rem;
+
+  &:hover {
+    border: 1px solid var(--color-text-dark-blue);
+    border-radius: var(--default-radius);
+    background-color: var(--color-text-dark-blue);
+    color: #fff;
+    transform: translateY(-0.3rem);
+
+    transition: background-color var(--timing-animation),
+      color var(--timing-animation);
+  }
+}
+
+.nav__button--signup {
+  padding: 0.8rem 1.6rem;
+  border: 1px solid var(--color-orange);
+  border-radius: calc(var(--default-radius) + 3rem);
+  color: var(--color-orange);
+  min-width: 15rem;
+  min-height: 4.5rem;
+
+  &:hover {
+    background-color: var(--color-orange);
+    color: #fff;
+    box-shadow: 0 1rem 2rem -0.5rem #f53838;
+    transform: translateY(-0.3rem);
+    transition: background-color var(--timing-animation),
+      color var(--timing-animation);
+  }
+}

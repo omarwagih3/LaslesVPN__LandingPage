@@ -1,0 +1,14 @@
+.seperator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 1.27rem 0;
+  text-align: center;
+
+  & p {
+    max-width: 55.5rem;
+    text-align: center;
+    margin-top: 2rem;
+  }
+}

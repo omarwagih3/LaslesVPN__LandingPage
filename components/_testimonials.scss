@@ -1,0 +1,124 @@
+.testimonials {
+  margin-bottom: 10.5rem;
+  padding-left: 12.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6rem;
+  // justify-content: space-between;
+  // align-items: center;
+  &__cards {
+    display: flex;
+    // flex-direction: column;
+    gap: 5rem;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    min-width: 40rem;
+    min-height: 23rem;
+    padding: 3rem;
+    color: var(--color-text-dark-blue);
+    border: 0.3rem solid var(--color-light-grey);
+    border-radius: 1rem;
+    // flex: 0 0 33.3%;
+    scroll-snap-align: center;
+    transition: all var(--timing-animation) ease;
+
+    &__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      &__image {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+      }
+
+      .person_name {
+        font-size: 1.8rem;
+        font-weight: 500;
+      }
+
+      .person_location {
+        font-size: 1.4rem;
+        color: var(--color-text-grey);
+        font-weight: 400;
+      }
+
+      &__rating img {
+        transform: translate(0.3rem, 0.2rem);
+      }
+    }
+
+    &:hover {
+      border: 0.3rem solid var(--color-vivid-orange);
+      // transform: translateY(-0.3rem);
+    }
+  }
+
+  &__scroller {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 6rem;
+    max-width: 91%;
+
+    &__dots {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    &__dot {
+      width: 1.5rem;
+      aspect-ratio: 1/1;
+      border-radius: 50%;
+      background-color: var(--color-grey);
+      transition: all var(--timing-animation) ease-in-out;
+    }
+
+    &__arrows {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    &__arrow {
+      display: grid;
+      place-items: center;
+      width: 6rem;
+      aspect-ratio: 1/1;
+      border: 0.2rem solid var(--color-vivid-orange);
+      border-radius: 50%;
+      color: var(--color-vivid-orange);
+      transition: all var(--timing-animation) ease;
+
+      &:hover {
+        cursor: pointer;
+        background-color: var(--color-vivid-orange);
+        color: white;
+        transform: translateY(-0.15rem);
+      }
+    }
+    &__arrow--right {
+      transform: scaleX(-1);
+      &:hover {
+        transform: scaleX(-1) translateY(-0.15rem);
+      }
+    }
+  }
+}
+.container:has(#card1:target) .testimonials__scroller__dot--active:nth-child(1),
+.container:has(#card6:target)
+  .testimonials__scroller__dot--active:nth-last-child(1) {
+  background-color: var(--color-vivid-orange);
+  width: 4.5rem;
+  height: 1.5rem;
+  border-radius: 1rem;
+}
